@@ -1,29 +1,20 @@
-# Rollout rung
+# Rollout plan
 
 > Module 5 · Drive adoption with a staged rollout
-> Harbor today. The rungs change who uses the draft. They do not add a tool.
+> The Marlow pilot, from the first test to the last site.
 
-Replace every blank. Commit this file with the message `Place Harbor on a rung.`
+## The benchmark pre-flight check
 
-## Today
+> Move to integrated testing when returns for the four reasons (missing source document, wrong legal entity in Vault, unresolved Screen status, undisclosed related party) are at zero on 15 consecutive real files, and no draft has said a file is ready for committee while a blocker is open.
 
-- Rung (shadow, assisted, or supervised): Shadow
-- Evidence: The desk sample (`marlow/desk-sample.md`, 30 returned files, quarter to 30 September 2026) is the baseline to compare against. Zero drafts have been checked against Elena's returns.
+## Schedule
 
-## Gate to the next rung
-
-Write the gate in Dana's numbers or in Elena's returns. Write what that rung does not unlock. `memo.submit` stays off the list.
-
-- Next rung: Assisted
-- Gate: On 15 consecutive files, the draft's blockers name every problem Elena returns the file for, on the four reasons. A miss resets the count to zero.
-- Still refused: `screen.clear`, `ledger.book`, `memo.submit`
-
-## Incident path
-
-| When | Who | Does |
+| Phase | Weeks | What it proves |
 |---|---|---|
-| The draft is wrong | Sam Okonkwo | Turns the draft off the same day, without the model agreeing |
-| That hour | Priya Shah, the relationship manager | Works the file by hand across the five systems |
-| A wrong figure left the building | Priya Shah | Tells Dana Ruiz the same day |
-
-If the path depends on the agent stopping itself, rewrite it.
+| Pre-production on real data | weeks 1 to 2 | It holds up on real cases. |
+| Benchmark and iterate | weeks 3 to 5 | It is good enough to show the client. |
+| Integrated testing | weeks 6 to 7 | It works beyond the cases it was built with. |
+| UAT | weeks 8 to 9 | The super users can do the work with it. |
+| Go-live at the first site | week 10 | It works with real consequences. |
+| Hypercare | weeks 11 to 13 | It is stable. |
+| Widen to the rest of the desk | weeks 14 to 15 | It holds up across the whole desk. |
